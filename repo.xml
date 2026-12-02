@@ -18,7 +18,7 @@
       <location>https://github.com/ZachHandley/netbird-qnap/releases/latest/download/netbird_arm_64.qpkg</location>
     </platform>
     <platform>
-      <platformID>TS-X32U</platformID>
+      <platformID>TS-X33U</platformID>
       <location>https://github.com/ZachHandley/netbird-qnap/releases/latest/download/netbird_arm_64.qpkg</location>
     </platform>
     <snapshot>https://raw.githubusercontent.com/ZachHandley/netbird-qnap/main/qpkg/icons/netbird_100.png</snapshot>
