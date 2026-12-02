@@ -34,6 +34,10 @@
       <location>https://github.com/ZachHandley/netbird-qnap/releases/latest/download/netbird_arm_64.qpkg</location>
     </platform>
     <platform>
+      <platformID>TS-NASARM_64</platformID>
+      <location>https://github.com/ZachHandley/netbird-qnap/releases/latest/download/netbird_arm_64.qpkg</location>
+    </platform>
+    <platform>
       <platformID>arm-x41</platformID>
       <location>https://github.com/ZachHandley/netbird-qnap/releases/latest/download/netbird_arm-x41.qpkg</location>
     </platform>
