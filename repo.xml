@@ -14,22 +14,6 @@
     <fwVersion>4.3.0</fwVersion>
     <version>0.0.0</version>
     <platform>
-      <platformID>x86_64</platformID>
-      <location>https://github.com/ZachHandley/netbird-qnap/releases/latest/download/netbird_x86_64.qpkg</location>
-    </platform>
-    <platform>
-      <platformID>TS-NASX86</platformID>
-      <location>https://github.com/ZachHandley/netbird-qnap/releases/latest/download/netbird_x86_64.qpkg</location>
-    </platform>
-    <platform>
-      <platformID>TS-X51</platformID>
-      <location>https://github.com/ZachHandley/netbird-qnap/releases/latest/download/netbird_x86_64.qpkg</location>
-    </platform>
-    <platform>
-      <platformID>TS-X73</platformID>
-      <location>https://github.com/ZachHandley/netbird-qnap/releases/latest/download/netbird_x86_64.qpkg</location>
-    </platform>
-    <platform>
       <platformID>TS-X32</platformID>
       <location>https://github.com/ZachHandley/netbird-qnap/releases/latest/download/netbird_arm_64.qpkg</location>
     </platform>
@@ -48,34 +32,6 @@
     <platform>
       <platformID>TS-X33U</platformID>
       <location>https://github.com/ZachHandley/netbird-qnap/releases/latest/download/netbird_arm_64.qpkg</location>
-    </platform>
-    <platform>
-      <platformID>TS-X33U</platformID>
-      <location>https://github.com/ZachHandley/netbird-qnap/releases/latest/download/netbird_arm_64.qpkg</location>
-    </platform>
-    <platform>
-      <platformID>TS-X35</platformID>
-      <location>https://github.com/ZachHandley/netbird-qnap/releases/latest/download/netbird_arm_64.qpkg</location>
-    </platform>
-    <platform>
-      <platformID>TS-X35A</platformID>
-      <location>https://github.com/ZachHandley/netbird-qnap/releases/latest/download/netbird_arm_64.qpkg</location>
-    </platform>
-    <platform>
-      <platformID>TS-X35EU</platformID>
-      <location>https://github.com/ZachHandley/netbird-qnap/releases/latest/download/netbird_arm_64.qpkg</location>
-    </platform>
-    <platform>
-      <platformID>TS-X42</platformID>
-      <location>https://github.com/ZachHandley/netbird-qnap/releases/latest/download/netbird_arm_64.qpkg</location>
-    </platform>
-    <platform>
-      <platformID>arm-x41</platformID>
-      <location>https://github.com/ZachHandley/netbird-qnap/releases/latest/download/netbird_arm-x41.qpkg</location>
-    </platform>
-    <platform>
-      <platformID>arm-x31</platformID>
-      <location>https://github.com/ZachHandley/netbird-qnap/releases/latest/download/netbird_arm-x31.qpkg</location>
     </platform>
     <snapshot>https://raw.githubusercontent.com/ZachHandley/netbird-qnap/main/qpkg/icons/netbird_100.png</snapshot>
     <forumLink>https://github.com/ZachHandley/netbird-qnap/issues</forumLink>
